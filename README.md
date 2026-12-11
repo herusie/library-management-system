@@ -106,4 +106,12 @@ These live at the top of `config.php`:
 - No fines, no reservations, no barcode scanner.
 - The tables are created by hand from `database.sql`. There are no migrations.
 
-<sub>Built by Jofel T. Dadiz · BS Information Technology, Jose Rizal University</sub>
+## Contributors
+
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/herusie"><img src="https://github.com/herusie.png?size=80" width="64" alt="herusie"><br><sub><b>herusie</b><br>Jofel Dadiz</sub></a></td>
+    <td align="center"><a href="https://github.com/AngelOsana"><img src="https://github.com/AngelOsana.png?size=80" width="64" alt="AngelOsana"><br><sub><b>AngelOsana</b><br>Angel Osana</sub></a></td>
+    <td align="center"><a href="https://github.com/alexsandraduhac2002-lab"><img src="https://github.com/alexsandraduhac2002-lab.png?size=80" width="64" alt="alexsandraduhac2002-lab"><br><sub><b>alexsandraduhac2002-lab</b><br>Alexsandra Duhac</sub></a></td>
+  </tr>
+</table>
